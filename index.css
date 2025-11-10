@@ -1,0 +1,157 @@
+:root {
+    --yellow: #E38826;
+    --light-green: #006970;
+    --dark-green: #004241;
+    --white: #FFFFFF;
+}
+
+html, body {
+    display: flex;
+    min-height: 100vh;
+    max-width: 100vw;
+    width: 100%;
+    margin: 0;
+}
+
+.outer {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+}
+
+.top {
+    flex: 2;
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+
+.inner1, .inner2, .inner3 {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner1 {
+    background-color: var(--yellow);
+}
+.inner2 {
+    background-color: var(--light-green);
+
+}
+.inner3 {
+    background-color: var(--dark-green);
+}
+.box, .box2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bottom {
+    flex: 1;
+    display: flex;
+    width: 100%;
+}
+
+.svg-class {
+    width: 64px;
+    height: 40px;
+    opacity: 1;
+}
+
+h1 {
+    color: var(--white);
+    margin: 0;
+    font-family: Big Shoulders Display, serif;
+}
+
+p{
+    color: var(--white);
+    line-height: 1.4;
+    text-align: left;
+    max-height: 119px;
+    width: 237px;
+    margin: 0;
+    font-family: Big Shoulders Display, serif;
+}
+
+.button {
+    padding: 0.6rem 1.5rem;
+    border-radius: 30px;
+    border: 1px solid var(--white);
+    background-color: inherit;
+    color: var(--white);
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: var(--white);
+}
+.yellow-btn:hover{
+    color: var(--yellow);
+}
+.light-green-btn:hover{
+    color: var(--light-green);
+}
+
+.dark-green-btn:hover{
+    color: var(--dark-green);
+}
+.button-and-text{
+    margin-top: 20px;
+}
+
+@media (max-width: 800px) {
+    .outer {
+        flex-direction: column;
+    }
+    .top {
+        flex: 1;
+        width: 100%;
+    }
+
+    .inner1,
+    .inner2 {
+        flex: 1;
+    }
+    .inner3 {
+        width: 100%;
+        align-items: center;
+    }
+    .box {
+        justify-content: center;
+    }
+    .box2{
+        justify-content: center;
+    }
+}
+
+
+@media (max-width: 560px) {
+    .top {
+        flex-direction: column;
+        flex: 2;
+    }
+
+    .h1 h1 {
+        font-size: 1.5rem;
+    }
+    .p p {
+        font-size: 0.9rem;
+    }
+    .button {
+        padding: 0.5rem 1rem;
+        font-size: 0.8rem;
+    }
+    .box, .box2{
+        gap:4px
+    }
+}
