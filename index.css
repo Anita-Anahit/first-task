@@ -1,16 +1,19 @@
 :root {
-    --yellow: #E38826;
-    --light-green: #006970;
     --dark-green: #004241;
-    --white: #FFFFFF;
+    --light-green: #006970;
+    --white: #ffffff;
+    --yellow: #e38826;
 }
 
-html, body {
+html,
+body {
     display: flex;
-    min-height: 100vh;
-    max-width: 100vw;
-    width: 100%;
+    font-family: "Big Shoulders Display", serif;
     margin: 0;
+    max-width: 100vw;
+    min-height: 100vh;
+    padding: 0;
+    width: 100%;
 }
 
 .outer {
@@ -21,98 +24,106 @@ html, body {
 }
 
 .top {
-    flex: 2;
     display: flex;
-    height: 100%;
+    flex: 2;
     width: 100%;
 }
 
-.inner1, .inner2, .inner3 {
-    flex: 1;
+.bottom {
     display: flex;
-    justify-content: center;
+    flex: 1;
+    width: 100%;
+}
+
+.inner1,
+.inner2,
+.inner3 {
     align-items: center;
+    display: flex;
+    flex: 1;
+    justify-content: center;
 }
 
 .inner1 {
     background-color: var(--yellow);
 }
+
 .inner2 {
     background-color: var(--light-green);
-
 }
+
 .inner3 {
     background-color: var(--dark-green);
 }
-.box, .box2{
+
+.box,
+.box2 {
     display: flex;
     flex-direction: column;
     gap: 10px;
-}
-
-.bottom {
-    flex: 1;
-    display: flex;
-    width: 100%;
-}
-
-.svg-class {
-    width: 64px;
-    height: 40px;
-    opacity: 1;
+    max-width: 280px;
+    padding: 1.5rem;
 }
 
 h1 {
     color: var(--white);
     margin: 0;
-    font-family: Big Shoulders Display, serif;
 }
 
-p{
+p {
     color: var(--white);
+    font-size: 1rem;
     line-height: 1.4;
-    text-align: left;
-    max-height: 119px;
-    width: 237px;
     margin: 0;
-    font-family: Big Shoulders Display, serif;
+    max-width: 237px;
+    text-align: left;
 }
 
 .button {
-    padding: 0.6rem 1.5rem;
-    border-radius: 30px;
+    align-items: center;
+    background-color: transparent;
     border: 1px solid var(--white);
-    background-color: inherit;
+    border-radius: 30px;
     color: var(--white);
-    font-size: clamp(0.9rem, 2vw, 1rem);
     cursor: pointer;
     display: flex;
-    align-items: center;
+    font-size: clamp(0.9rem, 2vw, 1rem);
     justify-content: center;
+    padding: 0.6rem 1.5rem;
     transition: all 0.3s ease;
 }
 
 .button:hover {
     background-color: var(--white);
 }
-.yellow-btn:hover{
-    color: var(--yellow);
+
+.button-and-text {
+    margin-top: 20px;
 }
-.light-green-btn:hover{
+
+.dark-green-btn:hover {
+    color: var(--dark-green);
+}
+
+.light-green-btn:hover {
     color: var(--light-green);
 }
 
-.dark-green-btn:hover{
-    color: var(--dark-green);
+.yellow-btn:hover {
+    color: var(--yellow);
 }
-.button-and-text{
-    margin-top: 20px;
+
+.svg-class {
+    height: 40px;
+    opacity: 1;
+    width: 64px;
 }
 
 @media (max-width: 800px) {
     .outer {
         flex-direction: column;
     }
+
     .top {
         flex: 1;
         width: 100%;
@@ -122,36 +133,40 @@ p{
     .inner2 {
         flex: 1;
     }
+
     .inner3 {
-        width: 100%;
         align-items: center;
+        width: 100%;
     }
-    .box {
+
+    .box,
+    .box2 {
         justify-content: center;
-    }
-    .box2{
-        justify-content: center;
+        max-width: 90%;
     }
 }
 
-
 @media (max-width: 560px) {
     .top {
-        flex-direction: column;
         flex: 2;
+        flex-direction: column;
     }
 
-    .h1 h1 {
+    h1 {
         font-size: 1.5rem;
     }
-    .p p {
+
+    p {
         font-size: 0.9rem;
     }
+
     .button {
-        padding: 0.5rem 1rem;
         font-size: 0.8rem;
+        padding: 0.5rem 1rem;
     }
-    .box, .box2{
-        gap:4px
+
+    .box,
+    .box2 {
+        gap: 4px;
     }
 }
